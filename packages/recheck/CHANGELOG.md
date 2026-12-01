@@ -1,5 +1,11 @@
 # @redocly/recheck
 
+## 2.86.1
+
+### Patch Changes
+
+- Updated @redocly/openapi-core to v2.86.1.
+
 ## 2.86.0
 
 ### Patch Changes

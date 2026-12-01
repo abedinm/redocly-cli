@@ -1,5 +1,14 @@
 # @redocly/openapi-core
 
+## 2.86.1
+
+### Patch Changes
+
+- Fixed an issue where `lint` reported the boolean schemas `true` and `false` in OpenAPI 3.1 and 3.2 descriptions as invalid.
+- Fixed an issue where `lint` reported the `cookie` value of a parameter's `style` field in OpenAPI 3.2 descriptions as invalid.
+- Fixed an issue where the `remove-x-internal` decorator left security requirements that used a removed security scheme.
+- Fixed an issue where the `security-defined` rule reported a security requirement that names a security scheme by its URI in OpenAPI 3.2 descriptions.
+
 ## 2.86.0
 
 ### Patch Changes

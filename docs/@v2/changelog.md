@@ -7,6 +7,21 @@ toc:
 
 <!-- do-not-remove -->
 
+## 2.86.1 (2026-12-01)
+
+### Patch Changes
+
+- Fixed an issue where a digest security scheme ignored the order of `x-security` entries.
+  The scheme overrode the `Authorization` header set by a later entry, and its first request sent the `Authorization` header set by an earlier entry or by a parameter.
+- Fixed an issue where the `join` command with the `--prefix-components-with-info-prop` option reported false component conflicts.
+- Fixed an issue where `lint` reported the boolean schemas `true` and `false` in OpenAPI 3.1 and 3.2 descriptions as invalid.
+- Fixed an issue where `lint` reported the `cookie` value of a parameter's `style` field in OpenAPI 3.2 descriptions as invalid.
+- Fixed an issue where the `remove-x-internal` decorator left security requirements that used a removed security scheme.
+- Fixed an issue where the `security-defined` rule reported a security requirement that names a security scheme by its URI in OpenAPI 3.2 descriptions.
+- Updated @redocly/openapi-core to v2.86.1.
+- Updated @redocly/respect-core to v2.86.1.
+- Fixed an issue where Respect failed with `r.trim is not a function` when a bearer, OAuth2, or OpenID Connect token in `x-security` was written as a number.
+
 ## 2.86.0 (2026-11-30)
 
 ### Minor Changes
